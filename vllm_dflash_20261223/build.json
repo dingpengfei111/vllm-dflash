@@ -1,0 +1,34 @@
+{
+  "base": "1962218ab44de15dace87130f2fe6274eec0ed51",
+  "head": "aee20b7055e3e98fba824018407f8574bf9fc14d",
+  "patched": {
+    "vllm/config/speculative.py": "540fac946181a357dd6b1e354b4059ea99d42ec8d3f1c676fd9aec8aa444dce9",
+    "vllm/model_executor/models/qwen3_dflash2.py": "711e204afe45372b32cc7ed71d3b47023a8ff8a3c9bdcd8c00462f1eec1c8ad3",
+    "vllm/v1/worker/gpu/spec_decode/dflash/cudagraph.py": "593252a33fde11ef66df80c437a5e9bb5d38e1e5dcedeb132057e83b3ff4813a",
+    "vllm/v1/worker/gpu/spec_decode/dflash/speculator.py": "e39feb941ce8239f081ea5e1f59c85ebf3ccb78d6a2a0bf6203cb9f8448ca868",
+    "vllm/v1/worker/gpu/spec_decode/dflash2/speculator.py": "1044c85b2ce04def7bc12af181eb4830fb61bd18b4aa1238269c7a24636d6d0e",
+    "vllm/v1/worker/gpu/spec_decode/dspark/speculator.py": "cac16a5b9ef5746fe123240d299a4cd25fdcf0db0a4ea182e1ba5840a4589c4b",
+    "vllm/v1/worker/gpu/spec_decode/dspine/speculator.py": "d7a9a3cbba9d43a8759e11f9944f3a517205603ca165358c78c75f72e529d012",
+    "vllm/v1/worker/gpu/spec_decode/lilicorr/speculator.py": "4e16db78c4bd16fb678c43d8107cf8a2167b37dafbb0cedea764274cd930fd16",
+    "vllm/v1/worker/gpu/spec_decode/xpress/speculator.py": "a028a62a93744ec2429e95098666c99639ccbad54b39902569d547fff1b1311f"
+  },
+  "base_files": 7147,
+  "wheel_sha256": "442947dfa6f869d57424440cc94dfd4695ca8a8cea58de84f56b2d8acb7f0a37",
+  "versions": {
+    "vllm": "0.36.0rc1.dev628+g1962218ab",
+    "torch": "2.14.0",
+    "triton": "3.8.0",
+    "flashinfer-python": "0.7.3",
+    "transformers": "5.22.2",
+    "xgrammar": "0.2.9",
+    "compressed-tensors": "0.20.1",
+    "meteorjson": "3.13.0",
+    "aiohttp": "3.14.5",
+    "pytest": "9.2.0"
+  },
+  "model": "b968826d9c46dd6066d109eabc6255188de91218",
+  "draft": "9b41424b7109f9c5413454f481b09a82b85333f4",
+  "model_manifest": "183c6ac1c08aa5589b8023b5c5a0e85efbabaefa4b4ceff5da41cc395ab3f1f8",
+  "draft_manifest": "6f58b224154a554883e2005fdf0794def879f55fd9d58e6443a43c67e518f4d5",
+  "inputs": "e760636c6695b548fd9fbbb51f08a5e31b12aa4b8c2ceb19070308c9a5421133"
+}

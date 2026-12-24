@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 245" role="img" aria-labelledby="title">
+  <title id="title">vllm-dflash: separate experiment baselines, bars start at zero</title>
+  <rect width="1060" height="245" rx="18" fill="#f3f6fb"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#122b46">
+    <g transform="translate(30 0)">
+      <text y="37" font-size="15" font-weight="bold" letter-spacing="1.2" fill="#405776">OFFLINE   /   B8   ·   K=7</text>
+      <text y="72" font-size="23" font-weight="bold">Output tokens / s</text>
+      <text x="465" y="72" text-anchor="end" font-size="24" font-weight="bold" fill="#00735e">+71.52%</text>
+      <text y="117" font-size="18">Original</text>
+      <rect x="92" y="100" width="285" height="20" rx="4" fill="#e0e7ef"/>
+      <rect x="92" y="100" width="154.80" height="20" rx="4" fill="#607d9f"/>
+      <text x="465" y="117" font-size="17" text-anchor="end" font-weight="bold">271.58</text>
+      <text y="162" font-size="18">Tiled</text>
+      <rect x="92" y="145" width="285" height="20" rx="4" fill="#e0e7ef"/>
+      <rect x="92" y="145" width="265.51" height="20" rx="4" fill="#07876f"/>
+      <text x="465" y="162" font-size="17" text-anchor="end" font-weight="bold">465.80</text>
+      <text y="207" font-size="18">Plain</text>
+      <rect x="92" y="190" width="285" height="20" rx="4" fill="#e0e7ef"/>
+      <rect x="92" y="190" width="222.36" height="20" rx="4" fill="#4f69c6"/>
+      <text x="465" y="207" font-size="17" text-anchor="end" font-weight="bold">390.10</text>
+    </g>
+    <g transform="translate(560 0)">
+      <text y="37" font-size="15" font-weight="bold" letter-spacing="1.2" fill="#405776">SERVING   /   C24   ·   K=1</text>
+      <text y="72" font-size="23" font-weight="bold">Output tokens / s</text>
+      <text x="465" y="72" text-anchor="end" font-size="24" font-weight="bold" fill="#00735e">+12.83%</text>
+      <text y="117" font-size="18">Wide</text>
+      <rect x="92" y="100" width="285" height="20" rx="4" fill="#e0e7ef"/>
+      <rect x="92" y="100" width="235.44" height="20" rx="4" fill="#607d9f"/>
+      <text x="465" y="117" font-size="17" text-anchor="end" font-weight="bold">1239.17</text>
+      <text y="162" font-size="18">Narrow</text>
+      <rect x="92" y="145" width="285" height="20" rx="4" fill="#e0e7ef"/>
+      <rect x="92" y="145" width="265.65" height="20" rx="4" fill="#07876f"/>
+      <text x="465" y="162" font-size="17" text-anchor="end" font-weight="bold">1398.18</text>
+      <text y="207" font-size="18">Prefix</text>
+      <rect x="92" y="190" width="285" height="20" rx="4" fill="#e0e7ef"/>
+      <rect x="92" y="190" width="246.21" height="20" rx="4" fill="#4f69c6"/>
+      <text x="465" y="207" font-size="17" text-anchor="end" font-weight="bold">1295.84</text>
+    </g>
+    <path d="M530 24 V221" stroke="#c4d1df"/>
+  </g>
+</svg>

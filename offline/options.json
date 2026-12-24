@@ -1,0 +1,33 @@
+{
+  "dtype": "bfloat16",
+  "seed": 20261207,
+  "max_model_len": 8320,
+  "max_num_seqs": 8,
+  "max_num_batched_tokens": 2048,
+  "enable_chunked_prefill": true,
+  "enable_prefix_caching": true,
+  "gpu_memory_utilization": 0.7,
+  "enforce_eager": false,
+  "generation_config": "vllm",
+  "kernel_config": {
+    "enable_jit_warmup": false
+  },
+  "compilation_config": {
+    "mode": 0,
+    "cudagraph_mode": "FULL_DECODE_ONLY",
+    "custom_ops": [
+      "all"
+    ],
+    "decode_cudagraph_capture_request_sizes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "disable_log_stats": false
+}
